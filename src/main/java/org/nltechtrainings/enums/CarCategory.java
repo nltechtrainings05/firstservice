@@ -1,5 +1,5 @@
 package org.nltechtrainings.enums;
 
 public enum CarCategory {
-    Hatchback, Sedan, Suv
+    Hatchback, Sedan, Suv3
 }
